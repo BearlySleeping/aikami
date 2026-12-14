@@ -18,7 +18,7 @@
 
 services:
   text:
-    image: ghcr.io/ggml-org/llama.cpp:server-rocm@sha256:437a9b8c695b7575f225a8018e96f785b044ccfeef94d409950a04e60969ad05
+    image: ghcr.io/ggml-org/llama.cpp:server-rocm@sha256:6cccf11100fa15590cc6dffd21a3216a5d7fb842205cd183501153d06c7b3797
     devices:
       - /dev/kfd:/dev/kfd
       - /dev/dri:/dev/dri
@@ -27,7 +27,7 @@ services:
       - render
 
   image:
-    image: ghcr.io/leejet/stable-diffusion.cpp:master-vulkan@sha256:306a437e2c1ee6c9d0fe3954606f085484edeab4e87b3c531b1169551a59205b
+    image: ghcr.io/leejet/stable-diffusion.cpp:master-vulkan@sha256:4be12fe86fcc7858e5e7750a6549841024c0567d60ca10895a1175ff2bdf572a
     devices:
       - /dev/kfd:/dev/kfd
       - /dev/dri:/dev/dri
